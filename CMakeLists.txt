@@ -25,9 +25,9 @@ juce_add_plugin(MagmaDrive
     COPY_PLUGIN_AFTER_BUILD FALSE)
 
 target_sources(MagmaDrive PRIVATE
-    Source/PluginProcessor.cpp
-    Source/PluginEditor.cpp
-    Source/VolcanoScene.cpp)
+    PluginProcessor.cpp
+    PluginEditor.cpp
+    VolcanoScene.cpp)
 
 target_compile_definitions(MagmaDrive PUBLIC
     JUCE_WEB_BROWSER=0
